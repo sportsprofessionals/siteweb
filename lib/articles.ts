@@ -10,6 +10,65 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    id: "liderazgo-nivel-5",
+    title:
+      "El Liderazgo de Nivel 5: El Catalizador para la Excelencia en las Organizaciones Deportivas",
+    summary:
+      "Descubre cómo la combinación de humildad excepcional y voluntad feroz transforma clubes, ligas y academias, con los ejemplos de Phil Jackson y Luis de la Fuente.",
+    author: "Sportsprofessionals, con base en Jim Collins",
+    imageUrl: "/articles/liderazgo-nivel-5.jpg",
+    sport: "Administración Deportiva",
+    content: `En la industria del deporte, la diferencia entre una organización "buena" y una "verdaderamente excelente" no radica únicamente en el talento de sus atletas, en la infraestructura o en los recursos financieros. La verdadera brecha se encuentra en la calidad de su liderazgo.
+
+El concepto de **Liderazgo de Nivel 5**, identificado por el investigador Jim Collins y su equipo, representa el nivel más alto dentro de una jerarquía de habilidades gerenciales. Aunque nació en el entorno corporativo, su aplicación en la administración y gestión deportiva se ha convertido en un modelo indispensable para transformar clubes, ligas, academias y entidades gubernamentales del deporte, llevándolas de la simple supervivencia o el éxito coyuntural, a la grandeza sostenible.
+
+<video-player src="/videos/liderazgo-nivel-5.mp4" poster="/articles/liderazgo-nivel-5-video.jpg" title="El Liderazgo de Nivel 5 en el Deporte"></video-player>
+
+LA DUALIDAD DEL LÍDER DEPORTIVO DE NIVEL 5
+Lo que distingue a un líder de Nivel 5 de un directivo tradicional —a menudo caracterizado por un ego desmedido y un carisma estridente— es la combinación paradójica de dos características fundamentales:
+
+1. **Humildad excepcional:** Estos líderes operan con una ausencia notable de ego. No buscan el protagonismo mediático; en su lugar, atribuyen los éxitos deportivos y administrativos a su grupo de trabajo (atletas, cuerpo técnico, staff administrativo). Por el contrario, asumen la responsabilidad total ante los fracasos o las crisis, mirando al espejo y no por la ventana.
+2. **Voluntad feroz:** Bajo esa modestia aparente late una determinación inquebrantable. Su objetivo no es el aplauso inmediato, sino hacer lo que sea necesario para garantizar el éxito a largo plazo de la institución. Construyen organizaciones deportivas sólidas, basadas en altos valores éticos, cultura de trabajo y progreso sostenible, más allá de los beneficios económicos o los títulos de corto plazo.
+
+CASOS DE ÉXITO EN LA ÉLITE DEPORTIVA MUNDIAL
+
+Ejemplo aplicado al entorno de las organizaciones deportivas
+
+La historia reciente y contemporánea del deporte nos ofrece ejemplos magistrales de este perfil de liderazgo:
+
+[IMAGEN: Phil Jackson (Chicago Bulls, NBA) | /articles/phil-jackson.jpg]
+
+- **Phil Jackson (Chicago Bulls, NBA):** A pesar de dirigir a talentos individuales sin precedentes como Michael Jordan y Scottie Pippen, Jackson adoptó una postura humilde. Introdujo técnicas de meditación y manejo del estrés para fortalecer la cohesión grupal, enfocándose en maximizar el potencial colectivo. Nunca presentó los seis campeonatos de la NBA como fruto exclusivo de su genio táctico, sino como el triunfo de una mentalidad compartida.
+
+[IMAGEN: Luis de la Fuente (Seleccionador Español) | /articles/luis-de-la-fuente.jpg]
+
+- **Luis de la Fuente (Selección Española, Campeona del Mundo 2026):** Un ejemplo contemporáneo y poderoso. Tras conquistar la Copa Mundial de la FIFA 2026™, De la Fuente desvió sistemáticamente los focos hacia sus jugadores y la estructura de la federación, destacando que "esta generación es un ejemplo para toda España". Su voluntad feroz se evidenció en decisiones impopulares pero necesarias, priorizando la cohesión, la disciplina y la ética del grupo sobre el talento individual o la presión mediática, construyendo así una identidad de juego robusta que unió su título al legado de 2010.
+
+APLICACIÓN EN EL CONTEXTO DEPORTIVO COLOMBIANO
+En Colombia y Latinoamérica, las organizaciones deportivas a menudo enfrentan desafíos de continuidad administrativa, profesionalización y gestión del talento. El Liderazgo de Nivel 5 nos enseña que para que un club, una academia de formación o una entidad territorial prospere, requiere directivos y entrenadores que entiendan que **el éxito es un proyecto institucional, no un logro personal**.
+
+Formar líderes capaces de construir culturas organizacionales basadas en valores, que resistan las crisis y que desarrollen el talento humano de manera integral, es el verdadero motor del desarrollo deportivo de nuestra región.
+
+CONCLUSIÓN
+El liderazgo de nivel 5 nos demuestra que la verdadera excelencia en el deporte no se mide solo por los trofeos en las vitrinas, sino por la capacidad de una organización para mantenerse vigente, ética y competitiva a lo largo del tiempo. La humildad para aprender y la voluntad para transformar son, en definitiva, las herramientas más poderosas de cualquier administrador o entrenador deportivo.
+
+<strong>¿Quieres llevar tu gestión deportiva al siguiente nivel?</strong> En **Sportsprofessionals** ofrecemos programas de formación teórica y práctica en administración deportiva, diseñados para fortalecer las competencias gerenciales y de liderazgo de los profesionales del deporte en Colombia. 👉 [Sportsprofessionals - Servicios Deportivos y Gestión](https://www.sportsprofessionals.com.co/)
+
+BIBLIOGRAFÍA Y REFERENCIAS
+
+Fuentes Académicas y Libros:
+- Burton, L. J., & Leberman, S. (2018). <em>Leadership in Sport: An Introduction</em>. Routledge.
+- Chelladurai, P. (2007). <em>Leadership in Physical Activity and Sport</em>. Fitness Information Technology.
+- Collins, J. (2001). <em>Good to Great: Why Some Companies Make the Leap... and Others Don't</em>. Harper Business.
+- Collins, J. (2005). Level 5 Leadership: The Triumph of Humility and Fierce Resolve. <em>Harvard Business Review</em>, 83(7-8), 136-146.
+- Yukl, G. (2013). <em>Leadership in Organizations</em> (8th ed.). Pearson.
+- Daft, R. (2023). <em>Administración, transformación digital y aplicaciones para América Latina</em>. Cengage, México.
+
+Fuentes Web y Casos de Estudio (Deporte de Élite):
+- FIFA. (2026, septiembre). <em>Luis de la Fuente: "Siempre intentamos ser fieles a nuestra idea"</em>. FIFA.com. Recuperado de [la entrevista en FIFA](https://www.fifa.com/es/tournaments/mens/worldcup/canadamexicousa2026/articles/entrevista-luis-de-la-fuente-espana-campeona-mundo-final-argentina)
+- [11 Principios de Liderazgo de Phil Jackson | PDF | Liderazgo | Creatividad](https://es.scribd.com/document/459994250/11-consejos-Phil-jackson)`,
+  },
+  {
     id: "principios-entrenamiento",
     title: "Principios Generales del Entrenamiento Deportivo",
     summary:
