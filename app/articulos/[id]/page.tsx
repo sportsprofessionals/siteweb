@@ -65,6 +65,26 @@ export default function ArticlePage() {
         const imageType = paragraph.match(/\[IMAGEN: (.*?)\]/)?.[1] || "";
         let imageName = "";
 
+        // Imagen con ruta propia: [IMAGEN: Pie de foto | /articles/archivo.jpg]
+        // Se muestra completa, sin recortar.
+        if (imageType.includes("|")) {
+          const [caption, imagePath] = imageType.split("|").map((part) => part.trim());
+          result.push(
+            <div key={`image-${index}`} className="my-6">
+              <img
+                src={imagePath}
+                alt={caption}
+                loading="lazy"
+                className="block mx-auto max-w-full w-auto h-auto max-h-[28rem] rounded-lg"
+              />
+              <p className="text-sm text-center text-muted-foreground mt-2">
+                {caption}
+              </p>
+            </div>
+          );
+          return;
+        }
+
         // Extended image mapping with more specific checks
         if (imageType.includes("FUTBOL")) {
           imageName = "futbol.jpg";
@@ -137,6 +157,7 @@ export default function ArticlePage() {
             <VideoPlayer 
               key={`video-${index}`}
               src={src}
+              poster={paragraph.match(/poster="([^"]+)"/)?.[1]}
               title={title}
             />
           );
@@ -183,6 +204,7 @@ export default function ArticlePage() {
           .replace(/^\*\s+/, '')
           .replace(/^\d+\.\s+/, '')
           .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+          .replace(/\[([^\]]+)\]\((https?:[^)]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer" class="text-[#0B8CBF] hover:text-[#0B8CBF]/80 underline">$1</a>')
           .trim();
         
         listItems.push(
