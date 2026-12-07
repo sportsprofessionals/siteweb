@@ -6,9 +6,10 @@ import { Play, ExternalLink } from 'lucide-react'
 interface VideoPlayerProps {
   src: string
   title: string
+  poster?: string
 }
 
-const VideoPlayer: React.FC<VideoPlayerProps> = ({ src, title }) => {
+const VideoPlayer: React.FC<VideoPlayerProps> = ({ src, title, poster }) => {
   const [isLoaded, setIsLoaded] = useState(false)
   const [error, setError] = useState<string | null>(null)
 
@@ -34,6 +35,28 @@ const VideoPlayer: React.FC<VideoPlayerProps> = ({ src, title }) => {
 
   const openInNewTab = () => {
     window.open(src, '_blank', 'noopener,noreferrer')
+  }
+
+  // Video propio guardado en /public/videos (mp4 o webm)
+  if (/\.(mp4|webm)$/i.test(src)) {
+    return (
+      <div className="bg-gradient-to-r from-[#0B8CBF]/10 to-[#60A5FA]/10 border border-[#0B8CBF]/20 rounded-xl p-6 my-6 shadow-lg">
+        <h3 className="text-lg font-semibold text-gray-800 flex items-center gap-2 mb-4">
+          📹 {title}
+        </h3>
+        <video
+          src={src}
+          poster={poster}
+          title={title}
+          controls
+          playsInline
+          preload={poster ? "none" : "metadata"}
+          className="w-full aspect-video rounded-lg bg-black"
+        >
+          Tu navegador no puede reproducir este video.
+        </video>
+      </div>
+    )
   }
 
   if (error) {
